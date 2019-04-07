@@ -65,4 +65,3 @@ yarn for our Node/Express services. If your submission requires dependencies out
 ecosystem then you should assume that your reviewers laptop will need a setup script that pulls down and
 configures all the dependencies (for instance, if you submit a DropWizard API do not assume the reviewer
 already has maven/gradle installed or remembers the colloquial 'start up this Java project' commands).
-[free public API](https://iextrading.com/developer/docs/#getting-started)
